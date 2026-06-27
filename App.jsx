@@ -610,32 +610,42 @@ import ChildComponents from "./ChildComponents";
 //     )
 // }
 
-import { createContext } from "react";
+// import { createContext } from "react";
 
-export let MyContext = createContext();
+// export let MyContext = createContext();
 
-import ChildA from "./ChildA";
-import ChildB from "./ChildB";
+// import ChildA from "./ChildA";
+// import ChildB from "./ChildB";
 
-let App =()=>{
-  console.log("I am Context API")
+// let App =()=>{
+//   console.log("I am Context API")
 
-  return(
-    <>
-    <h1>
-      <b>I am Context API</b>
-    </h1>
-    <MyContext.Provider value={"http://react.dev/"}>
-        <ChildA/>
-        <ChildB/>
-    </MyContext.Provider>
-    </>
-  )
+//   return(
+//     <>
+//     <h1>
+//       <b>I am Context API</b>
+//     </h1>
+//     <MyContext.Provider value={"http://react.dev/"}>
+//         <ChildA/>
+//         <ChildB/>
+//     </MyContext.Provider>
+//     </>
+//   )
 
-}
+// }
 
+import ChildA from "./ChildA"
+import ChildB from "./ChildB"
 
-
+const App =()=>{
+    return (
+        <>
+        <h1>App Component</h1>
+        <ChildA userName = "Janarthanan"/>
+        <ChildA userName = "Janarthanan Balasundaramoorthy"/>
+        </>
+    );
+};
 
 
 
