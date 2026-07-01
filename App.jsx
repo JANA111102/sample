@@ -637,16 +637,25 @@ import ChildComponents from "./ChildComponents";
 import ChildA from "./ChildA"
 import ChildB from "./ChildB"
 
-const App =()=>{
-    return (
-        <>
-        <h1>App Component</h1>
-        <ChildA userName = "Janarthanan"/>
-        <ChildA userName = "Janarthanan Balasundaramoorthy"/>
-        </>
-    );
-};
+// const App =()=>{
+//     return (
+//         <>
+//         <h1>App Component</h1>
+//         <ChildA userName = "Janarthanan"/>
+//         <ChildA userName = "Janarthanan Balasundaramoorthy"/>
+//         </>
+//     );
+// };
 
+function App(){
+  return(
+    <>
+    <h1>App Component</h1>
+    <ChildA/>
+    <ChildB/>
+    </>
+  )
+}
 
 
 
