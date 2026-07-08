@@ -647,15 +647,151 @@ import ChildB from "./ChildB"
 //     );
 // };
 
-function App(){
-  return(
-    <>
-    <h1>App Component</h1>
-    <ChildA/>
-    <ChildB/>
-    </>
-  )
-}
+// function App(){
+//   return(
+//     <>
+//     <h1>App Component</h1>
+//     <ChildA/>
+//     <ChildB/>
+//     </>
+//   )
+// }
+
+
+
+// let App=()=>{
+
+//   let [name ,setName]=useState("");
+//   const [email , setEmail]=useState("");
+//   const [contactNo , setContactNo]=useState("");
+
+//   let handleSubmit =(e)=>{
+//     e.preventDefault();
+//     console.log("Form Submited");
+
+//     console.log(name);
+//     console.log(email);
+//     console.log(contactNo);
+
+//   };
+
+// return(
+//   <>
+
+//   <h3>Registeration Form </h3>
+
+//   <form onSubmit={handleSubmit}>
+//     <label> Name :</label>
+//     <input type="text" value={name} 
+//     onChange={(e)=>{
+//       console.log(e.target.value);
+//       setName(e.target.value);
+//     }}
+//     /><br/><br/>
+//     <label> Email :</label>
+//     <input type="email" value={email} 
+//     onChange={(e)=>{
+//       console.log(e.target.value);
+//       setEmail(e.target.value);
+//     }}
+//     /><br/><br/>
+//     <label> Contact No :</label>
+//     <input type="tel" value={contactNo} 
+//     onChange={(e)=>{
+//       console.log(e.target.value);
+//       setContactNo(e.target.value);
+//     }}
+//     />
+//     <br/><br/>
+//     <button type="Submit">Submit</button>
+
+//   </form>
+
+//   </>
+// )
+
+// };
+
+
+let App =()=>{
+
+let[num1 , setNum]=useState("");
+let[num2 , setNum2]=useState("");
+let[num3 , setNum3]=useState("");
+let[num4 , setNum4]=useState("");
+let[num5 , setNum5]=useState("");
+let handleSubmit =(e)=>{
+  e.preventDefault();
+  console.log("Form Submited");
+  
+  console.log(total);
+  
+};
+
+let n1=Number(num1);
+let n2=Number(num2);
+let n3=Number(num3);
+let n4=Number(num4);
+let n5=Number(num5);
+
+let [total,settotal]=useState();
+
+return(
+  <>
+  
+  <h2>Sum of 5 Numbers</h2>
+
+  <form onSubmit={handleSubmit}>
+  <label> Number 1 :</label>
+     <input type="number" value={num1} 
+      onChange={(e)=>{
+      console.log(e.target.value);
+      setNum(e.target.value);
+    }}
+    /><br/><br/>
+  <label> Number 2 :</label>
+    <input type="number" 
+      onChange={(e)=>{
+      console.log(e.target.value);
+      setNum2(e.target.value);
+    }}
+    /><br/><br/>  
+  <label> Number 3 :</label>
+    <input type="number" 
+      onChange={(e)=>{
+      console.log(e.target.value);
+      setNum3(e.target.value);
+   }}
+   /><br/><br/>
+  <label> Number 4 :</label>
+   <input type="number" 
+      onChange={(e)=>{
+      console.log(e.target.value);
+      setNum4(e.target.value);
+  }}
+  /><br/><br/>
+<label> Number 5 :</label>
+  <input type="number"
+      onChange={(e)=>{
+      console.log(e.target.value);
+      setNum5(e.target.value);
+ }}
+ /><br/><br/>
+
+<button type="submit" onClick={()=>{
+  setTotal(num1+num2+num3+num4+num5);
+}}>Total</button>
+<h6>()=>{setTotal(n1+n2+n3+n4+n5)}</h6>
+
+  </form>
+
+
+  </>
+)
+
+
+};
+
 
 
 
